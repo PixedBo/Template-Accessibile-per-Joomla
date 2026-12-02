@@ -13,7 +13,7 @@
 			<downloadurl type="full" format="zip">https://github.com/PixedBo/Template-Accessibile-per-Joomla/releases/download/v1.3.0/plg_sampledata_templateaccessibile_v1.3.0.zip</downloadurl>
 		</downloads>
 		<tags><tag>stable</tag></tags>
-		<sha256>SHA256_DELLO_ZIP_DEL_PLUGIN_DA_INSERIRE_ALLA_RELEASE</sha256>
+		<sha256>cc51443604f1728e30d071cf91bcc93b679e35e4f00266ab88a3f7ca43485752</sha256>
 		<targetplatform name="joomla" version="((5\.4)|(6\.[01234]))" />
 	</update>
 </updates>
